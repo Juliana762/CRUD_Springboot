@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    color: #5c3b4a;
+    min-height: 100vh;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* ENCABEZADO */
+
+header {
+    background: linear-gradient(135deg, #f8c8d8, #fce4ec);
+    text-align: center;
+    padding: 35px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 20px rgba(220, 150, 170, 0.2);
+}
+
+header h1 {
+    color: #a64d6d;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #805565;
+}
+
+/* CONTENIDO */
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 25px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(220, 150, 170, 0.15);
+}
+
+.tarjeta h2 {
+    color: #a64d6d;
+    margin-bottom: 20px;
+}
+
+/* FORMULARIO */
+
+.campo {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #805565;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #f0b6c7;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #d87899;
+    box-shadow: 0 0 0 3px #fde4ec;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #d87899;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #bd5f80;
+}
+
+/* LISTA */
+
+.titulo-lista {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.boton-actualizar {
+    width: auto;
+    padding: 8px 15px;
+    background: #f3b5c8;
+}
+
+.usuario {
+    background: #fff5f8;
+    border-left: 5px solid #e899b3;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 10px;
+}
+
+.usuario h3 {
+    color: #a64d6d;
+    margin-bottom: 5px;
+}
+
+.usuario p {
+    color: #805565;
+}
+
+.mensaje {
+    text-align: center;
+    color: #a87888;
+    padding: 25px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor {
+        width: 92%;
+    }
+}

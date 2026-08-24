@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestión de Usuarios</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <header>
+        <h1> Gestión de Usuarios</h1>
+        <p>Administra los usuarios de forma fácil y sencilla</p>
+    </header>
+
+    <main>
+
+        <!-- FORMULARIO -->
+        <section class="tarjeta formulario">
+            <h2>Registrar nuevo usuario</h2>
+
+            <form id="formularioUsuario">
+
+                <div class="campo">
+                    <label>Nombre</label>
+                    <input type="text" id="nombre" placeholder="Ingresa el nombre" required>
+                </div>
+
+                <div class="campo">
+                    <label>Correo electrónico</label>
+                    <input type="email" id="correo" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <button type="submit">
+                    Guardar usuario
+                </button>
+
+            </form>
+        </section>
+
+        <!-- LISTA -->
+        <section class="tarjeta">
+            <div class="titulo-lista">
+                <h2>Usuarios registrados</h2>
+                <button class="boton-actualizar" onclick="listarUsuarios()">
+                    Actualizar
+                </button>
+            </div>
+
+            <div id="listaUsuarios" class="lista-usuarios">
+                <p class="mensaje">Cargando usuarios...</p>
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
